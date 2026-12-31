@@ -561,7 +561,7 @@ namespace EQEmu_Patcher
             if (myHash != "" && isNeedingSelfUpdate)
             {
                 StatusLibrary.Log("Self update needed, starting with self patch...");
-                string url = $"{patcherUrl}/{fileName}.exe";
+                string url = $"{patcherUrl}{fileName}.exe";
                 try
                 {
                     var data = await Download(cts, url);
